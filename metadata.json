@@ -1,0 +1,5 @@
+{
+  "name": "Portal Nacional de Subastas",
+  "description": "Buscador nacional de subastas judiciales y administrativas. Integra portales electrónicos (CSJN, SCBA, Córdoba) y boletines oficiales provinciales.",
+  "requestFramePermissions": []
+}
